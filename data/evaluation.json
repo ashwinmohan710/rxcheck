@@ -1,0 +1,11 @@
+{
+ "trials": 600,
+ "right_bottles": 300,
+ "right_passed": 264,
+ "right_sent_to_hand_check": 35,
+ "right_stopped": 1,
+ "wrong_bottles": 300,
+ "wrong_passed": 0,
+ "wrong_stopped": 271,
+ "wrong_sent_to_hand_check": 29
+}
